@@ -9,12 +9,10 @@ vim.opt.rtp:prepend(vim.env.LAZY or lazypath)
 require("lazy").setup({
   spec = {
     { "LazyVim/LazyVim", import = "lazyvim.plugins" },
-    -- { "christoomey/vim-tmux-navigator", lazy = false },
     { import = "lazyvim.plugins.extras.lang.typescript" },
     { import = "lazyvim.plugins.extras.lang.rust" },
     { import = "lazyvim.plugins.extras.lang.go" },
     { import = "lazyvim.plugins.extras.coding.luasnip" },
-    -- "lazyvim.plugins.extras.lang.haskell",
     { import = "plugins" },
     { "Shatur/neovim-ayu", lazy = false },
     { "neovim/nvim-lspconfig", lazy = false },
